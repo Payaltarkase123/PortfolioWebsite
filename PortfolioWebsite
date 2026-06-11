@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dhanshree Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Dhanshree Tarkase</h1>
+
+<h2>BCA Student</h2>
+
+<p>Java | C++ | SQL | HTML | CSS</p>
+
+<h3>Projects</h3>
+
+<ul>
+<li>Student Management System</li>
+<li>Area Calculator</li>
+<li>Array Sum Program</li>
+<li>Vowel Counter</li>
+</ul>
+
+<h3>Contact</h3>
+
+<p>Email: tarkasepayal91@gmail.com</p>
+
+</body>
+</html>
